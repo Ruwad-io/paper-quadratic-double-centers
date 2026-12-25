@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/quadratic-double-centers. This repository is kept as a read-only archive.
+
 # Limit cycles in the whole plane near a line of quadratic double centers
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
